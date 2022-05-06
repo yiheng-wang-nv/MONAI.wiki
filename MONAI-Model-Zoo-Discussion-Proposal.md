@@ -26,28 +26,38 @@ It is a library that contains popular 2d computer vision models. Similar as timm
 
 As for MONAI Bundle based model zoo, I think we can create a new repository under `Project-MONAI`. The directory of the model zoo is like:
 
-![image](https://user-images.githubusercontent.com/68361391/167088671-3786eb9e-eb1c-4a09-babc-ac1de876cd9d.png)
+![image](https://user-images.githubusercontent.com/68361391/167116308-e8086aa0-46bb-4b96-9b3d-70d245a88c7c.png)
 
-### PR Requirements (Draft)
+### PR Review Process
+
+#### PR Requirements (Draft)
 
 * Bundle format, it should meet the requirements of [MONAI Bundle Specification](https://docs.monai.io/en/latest/mb_specification.html).
 * Reproducibility, a clear description about how to reproduce the performance (accuracy and/or speed) should be included, and reviewers are able to achieve the same train/val/inference results.
-* Other necessary information (in a unified format), such as the version number with the change logs. It will be helpful to automatically collect the updates.
 
-### Large Files
+#### How to Handle Large Files
 
 A bundle may include large files such as model weights, we may also need to discuss about when and how to handle them. The following are two of the possible ways.
 
-#### 1. Provide Download Links of Large Files
-
-Users can submit a PR that includes a bundle except all large files (a file larger that 100MB is considered as [large file](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github)). For all large files, a `yml/json` file which contains a mapping between the download link and the destination (local path) should be provided. If the PR is passed the review and merged, an automatic script will be used to grab the large files into the bundle path, then compress the bundle into the stored place (ngc/Github release).
-
-![Screen Shot 2022-05-06 at 4 00 00 PM](https://user-images.githubusercontent.com/68361391/167091603-f1c36495-535f-49d9-9e0e-332ea2d2f9f1.png)
-
-#### 2. Include Large Files via Using Git LFS
+**1. Include Large Files via Using Git LFS**
 
 In this way, user can use the command like `git lfs pull --include="[path to bundle weights].pt" --exclude=""` to grab their expected large files.
 
-### Next Step
+**2. Provide Download Links of Large Files**
+
+This way refers to [`open_model_zoo`](https://github.com/openvinotoolkit/open_model_zoo/blob/master/models/public/bert-base-ner/model.yml#L39)
+
+Users can submit a PR that includes a bundle except all large files (a file larger that 100MB is considered as [large file](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github)). For all large files, a `yml/json` file which contains a mapping between the download link and the destination (local path) should be provided.
+
+![image](https://user-images.githubusercontent.com/68361391/167116561-67f0ef5d-6594-402f-b8b6-42458e77bfb1.png).
+
+#### Review Process (Draft)
+
+The following flow chart shows the whole review process, where the last two steps should be automatically executed.
+
+![Screen Shot 2022-05-06 at 7 03 53 PM](https://user-images.githubusercontent.com/68361391/167119923-63e21b89-8969-45bb-935d-723594b11a58.png)
+
+
+#### Next Step
 
 Automatic CI/CD to check the format of bundles.
