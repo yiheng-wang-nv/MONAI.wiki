@@ -2,9 +2,13 @@
 
 ### [ONNX](https://github.com/onnx/models)
 
-The Open Neural Network Exchange (ONNX) Model Zoo contains a collection of pre-trained models contributed by community member. It uses Git LFS to store model files. The model zoo contains multiple text and vision tasks, and for each task, each model has its own subfolder which contains model weights, readme and some other necessary files. For example:
+The Open Neural Network Exchange (ONNX) Model Zoo contains a collection of pre-trained models contributed by community member. It uses Git LFS to store model files.
 
-[click here to check the page of yolov4](https://github.com/onnx/models/tree/main/vision/object_detection_segmentation/yolov4).
+The model zoo contains multiple text and vision tasks, and for each task, each model has its own subfolder which contains model weights, readme and some other necessary files.
+
+For example, the following link is the place to store the `yolov4` model which is used in object detection and segmentation:
+
+https://github.com/onnx/models/tree/main/vision/object_detection_segmentation/yolov4
 
 It collects various interesting models (paper), and encourage people to contribute the model (by submit a PR) according to the [contribution guide](https://github.com/onnx/models/blob/main/contribute.md).
 
