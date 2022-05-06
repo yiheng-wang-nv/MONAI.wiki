@@ -20,7 +20,7 @@ The Pytorch Image Models (timm) is a repository that contains the implementation
 
 It is a library that contains popular 2d computer vision models. Similar as timm, it includes the implementations of models in the repository. The different place is that all weights are saved outside of Github.
 
-## MONAI Model Zoo Proposal
+## Proposal
 
 ### Github Page
 
@@ -55,7 +55,8 @@ Users can submit a PR that includes a bundle except all large files (a file larg
 
 The following flow chart shows the whole review process, where the last two steps should be automatically executed.
 
-![Screen Shot 2022-05-06 at 7 13 06 PM](https://user-images.githubusercontent.com/68361391/167121175-cdbf889e-e981-4c0d-bc05-cec35ab01488.png)
+![Screen Shot 2022-05-06 at 8 02 38 PM](https://user-images.githubusercontent.com/68361391/167127780-6fd79cf1-3bdd-4297-bef2-5aff526e2fd9.png)
+
 
 #### Next Step
 
