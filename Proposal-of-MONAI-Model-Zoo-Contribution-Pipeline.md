@@ -33,7 +33,7 @@ As for MONAI Bundle based model zoo, I think we can create a new repository unde
 #### PR Requirements (Draft)
 
 * Bundle format, it should meet the requirements of [MONAI Bundle Specification](https://docs.monai.io/en/latest/mb_specification.html).
-* Reproducibility, a clear description about how to reproduce the performance (accuracy and/or speed) should be included, and reviewers are able to achieve the same train/val/inference results.
+* Reproducibility, a clear description about how to reproduce the performance (accuracy and/or speed) should be included.
 
 #### How to Handle Large Files
 
